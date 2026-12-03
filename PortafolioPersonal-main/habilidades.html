@@ -15,8 +15,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
     <link rel="preload" as="image" href="img/bg/space.webp" media="(min-width: 901px)">
     <link rel="preload" as="image" href="img/bg/space-sm.webp" media="(max-width: 900px)">
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css?v=3">
+    <script src="js/main.js?v=3" defer></script>
 </head>
 <body class="bg-space" data-page="skills">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -47,18 +47,25 @@
             <li class="skill">Nano</li>
         </ul>
 
-        <a class="arrow arrow--side" href="proyectos.html" aria-label="Ver mis proyectos" title="Ver mis proyectos">
-            <img src="img/ui/arrow.svg" alt="" width="54" height="105">
-        </a>
+        <div class="next-page">
+            <a class="arrow" href="proyectos.html" aria-label="Ver mis proyectos" title="Ver mis proyectos">
+                <img src="img/ui/arrow.svg" alt="" width="54" height="105">
+            </a>
+        </div>
     </main>
 
-    <nav aria-label="Redes sociales">
-        <ul class="socials" data-socials></ul>
-    </nav>
-    <div class="planet" aria-hidden="true">
-        <img src="img/ui/earth-skills.webp" srcset="img/ui/earth-skills-sm.webp 760w, img/ui/earth-skills.webp 1314w" sizes="(max-width: 600px) 135vw, (max-width: 900px) 100vw, 900px" alt="" width="1314" height="495" decoding="async">
+    <div class="planet">
+        <img class="planet__img" src="img/ui/earth-skills.webp" srcset="img/ui/earth-skills-sm.webp 760w, img/ui/earth-skills.webp 1314w" sizes="(max-width: 600px) 175vw, (max-width: 900px) 110vw, 760px" alt="" width="1314" height="495" decoding="async" aria-hidden="true">
+        <div class="planet__slot" id="planet-slot"></div>
     </div>
-    <img class="hint hint--press" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
-    <img class="hint hint--scroll" src="img/ui/hint-scroll.svg" alt="" aria-hidden="true" width="90" height="126">
+    <aside class="rail rail--left">
+        <nav aria-label="Redes sociales">
+            <ul class="socials" data-socials></ul>
+        </nav>
+        <img class="hint" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
+    </aside>
+    <aside class="rail rail--right" aria-hidden="true">
+        <img class="hint" src="img/ui/hint-scroll.svg" alt="" width="90" height="126">
+    </aside>
 </body>
 </html>

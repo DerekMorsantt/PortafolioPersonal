@@ -137,6 +137,7 @@ function initPrefetch() {
 /* Panel "Click to open" reutilizable (inicio y proyectos) */
 function bindReveal(button, panel, onOpen) {
     const open = () => {
+        document.body.classList.add('has-open');
         button.hidden = true;
         button.setAttribute('aria-expanded', 'true');
         panel.hidden = false;
@@ -144,6 +145,7 @@ function bindReveal(button, panel, onOpen) {
         onOpen?.();
     };
     const close = () => {
+        document.body.classList.remove('has-open');
         panel.hidden = true;
         button.hidden = false;
         button.setAttribute('aria-expanded', 'false');
@@ -191,6 +193,7 @@ function initProjects() {
     const nextBtn = $('.arrow--next', root);
     const dotsEl = $('.dots', root);
     const status = $('#carousel-status');
+    const slot = $('#planet-slot'); // el botón "Click to open" va sobre el planeta
     const prevPage = root.dataset.prevPage;
 
     let index = Math.max(0, PROJECTS.findIndex((p) => p.slug === location.hash.slice(1)));
@@ -236,8 +239,9 @@ function initProjects() {
                 el('span', { className: 'slide__counter', textContent: `${String(index + 1).padStart(2, '0')} / ${String(PROJECTS.length).padStart(2, '0')}` }),
                 project.title,
             ]),
-            el('div', { className: 'slide__body' }, [openBtn, card]),
+            card,
         );
+        slot.replaceChildren(openBtn);
 
         const reveal = bindReveal(openBtn, card, () => { opened = true; });
         slideEl._reveal = reveal;
@@ -245,6 +249,7 @@ function initProjects() {
             openBtn.hidden = true;
             card.hidden = false;
         }
+        document.body.classList.toggle('has-open', opened);
 
         slideEl.classList.remove('is-next', 'is-prev');
         if (direction && !reducedMotion) {

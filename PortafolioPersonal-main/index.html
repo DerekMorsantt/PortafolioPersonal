@@ -15,8 +15,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
     <link rel="preload" as="image" href="img/bg/galaxy.webp" media="(min-width: 901px)">
     <link rel="preload" as="image" href="img/bg/galaxy-sm.webp" media="(max-width: 900px)">
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css?v=3">
+    <script src="js/main.js?v=3" defer></script>
 </head>
 <body class="bg-galaxy" data-page="home">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -29,13 +29,10 @@
         <img class="hero-title" src="img/ui/title-hello.webp" alt="Hello fellow galaxy member — A message from Earth" width="902" height="133" fetchpriority="high">
         <img class="hero-name" src="img/ui/i-am-derek.png" alt="I am Derek" width="331" height="51">
 
-        <div class="push-bottom">
-            <button id="open-about" class="open-btn" type="button" aria-expanded="false" aria-controls="about">
-                <img src="img/ui/click-to-open.webp" alt="Click to open" width="259" height="179">
-            </button>
+        <div>
             <section id="about" class="card" tabindex="-1" aria-label="Sobre mí" hidden>
                 <p>Hola, soy <strong>Derek Morales</strong>, de 4.° Bachillerato en Computación. Manejo Java, HTML, CSS y SQL. En este portafolio encontrarás mis mejores proyectos.</p>
-                <div class="card__actions" style="margin-top: 1rem">
+                <div class="card__actions">
                     <a class="btn" href="habilidades.html">Mis habilidades</a>
                     <a class="btn btn--solid" href="proyectos.html">Ver proyectos</a>
                 </div>
@@ -43,13 +40,22 @@
         </div>
     </main>
 
-    <nav aria-label="Redes sociales">
-        <ul class="socials" data-socials></ul>
-    </nav>
-    <div class="planet" aria-hidden="true">
-        <img src="img/ui/earth-home.webp" srcset="img/ui/earth-home-sm.webp 760w, img/ui/earth-home.webp 1347w" sizes="(max-width: 600px) 135vw, (max-width: 900px) 110vw, 1100px" alt="" width="1347" height="495" decoding="async">
+    <div class="planet">
+        <img class="planet__img" src="img/ui/earth-home.webp" srcset="img/ui/earth-home-sm.webp 760w, img/ui/earth-home.webp 1347w" sizes="(max-width: 600px) 175vw, (max-width: 900px) 110vw, 1100px" alt="" width="1347" height="495" decoding="async" aria-hidden="true">
+        <div class="planet__slot" id="planet-slot">
+            <button id="open-about" class="open-btn" type="button" aria-expanded="false" aria-controls="about">
+                <img src="img/ui/click-to-open.webp" alt="Click to open" width="259" height="179">
+            </button>
+        </div>
     </div>
-    <img class="hint hint--press" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
-    <img class="hint hint--scroll" src="img/ui/hint-scroll.svg" alt="" aria-hidden="true" width="90" height="126">
+    <aside class="rail rail--left">
+        <nav aria-label="Redes sociales">
+            <ul class="socials" data-socials></ul>
+        </nav>
+        <img class="hint" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
+    </aside>
+    <aside class="rail rail--right" aria-hidden="true">
+        <img class="hint" src="img/ui/hint-scroll.svg" alt="" width="90" height="126">
+    </aside>
 </body>
 </html>

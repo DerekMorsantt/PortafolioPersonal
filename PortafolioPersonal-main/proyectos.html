@@ -15,8 +15,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
     <link rel="preload" as="image" href="img/bg/planet.webp" media="(min-width: 901px)">
     <link rel="preload" as="image" href="img/bg/planet-sm.webp" media="(max-width: 900px)">
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css?v=3">
+    <script src="js/main.js?v=3" defer></script>
 </head>
 <body class="bg-planet" data-page="projects">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -51,10 +51,18 @@
         <p id="carousel-status" class="visually-hidden" aria-live="polite"></p>
     </main>
 
-    <div class="planet" aria-hidden="true">
-        <img src="img/ui/earth-projects.webp" srcset="img/ui/earth-projects-sm.webp 760w, img/ui/earth-projects.webp 1243w" sizes="(max-width: 600px) 135vw, (max-width: 900px) 100vw, 1000px" alt="" width="1243" height="492" decoding="async">
+    <div class="planet">
+        <img class="planet__img" src="img/ui/earth-projects.webp" srcset="img/ui/earth-projects-sm.webp 760w, img/ui/earth-projects.webp 1243w" sizes="(max-width: 600px) 175vw, (max-width: 900px) 110vw, 820px" alt="" width="1243" height="492" decoding="async" aria-hidden="true">
+        <div class="planet__slot" id="planet-slot"></div>
     </div>
-    <img class="hint hint--press" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
-    <img class="hint hint--scroll" src="img/ui/hint-scroll.svg" alt="" aria-hidden="true" width="90" height="126">
+    <aside class="rail rail--left">
+        <nav aria-label="Redes sociales">
+            <ul class="socials" data-socials></ul>
+        </nav>
+        <img class="hint" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
+    </aside>
+    <aside class="rail rail--right" aria-hidden="true">
+        <img class="hint" src="img/ui/hint-scroll.svg" alt="" width="90" height="126">
+    </aside>
 </body>
 </html>
