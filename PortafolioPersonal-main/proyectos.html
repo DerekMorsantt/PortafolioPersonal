@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Mis proyectos | Derek Morales</title>
+    <meta name="description" content="Proyectos de Derek Morales: hospital en Java, e-commerce, restaurantes, portafolio Java y lista de compras.">
+    <meta name="theme-color" content="#1d1d2c">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mis proyectos | Derek Morales">
+    <meta property="og:description" content="Proyectos de Derek Morales: hospital en Java, e-commerce, restaurantes, portafolio Java y lista de compras.">
+    <link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
+    <link rel="preload" as="image" href="img/bg/planet.webp" media="(min-width: 901px)">
+    <link rel="preload" as="image" href="img/bg/planet-sm.webp" media="(max-width: 900px)">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="bg-planet" data-page="projects">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="topbar">
+        <a class="toplink" href="contacto.html">Contact me</a>
+    </header>
+
+    <main id="main" class="stage">
+        <h1><img class="page-title" src="img/ui/title-projects.svg" alt="My projects" width="368" height="136"></h1>
+
+        <section id="carousel" class="carousel" aria-roledescription="carrusel" aria-label="Proyectos" data-prev-page="habilidades.html">
+            <button class="arrow arrow--prev" type="button" aria-label="Proyecto anterior">
+                <img src="img/ui/arrow.svg" alt="" width="54" height="105">
+            </button>
+            <div class="slide" aria-live="off">
+                <noscript>
+                    <ul class="project-list">
+                        <li><a href="https://github.com/DerekMorsantt/Hospital-2025">Hospital (Java)</a></li>
+                        <li><a href="https://github.com/DerekMorsantt/pruebacortalab">E-commerce (HTML y CSS)</a></li>
+                        <li><a href="https://github.com/DerekMorsantt/lab2prueba">Restaurante (HTML y CSS)</a></li>
+                        <li><a href="https://github.com/DerekMorsantt/PortafolioJava">Portafolio Java</a></li>
+                        <li><a href="https://github.com/DerekMorsantt/listaDeCompras">Lista de compras (JavaScript)</a></li>
+                        <li><a href="https://github.com/DerekMorsantt?tab=repositories">Todos mis proyectos</a></li>
+                    </ul>
+                </noscript>
+            </div>
+            <button class="arrow arrow--next" type="button" aria-label="Siguiente proyecto">
+                <img src="img/ui/arrow.svg" alt="" width="54" height="105">
+            </button>
+            <ul class="dots" aria-label="Elegir proyecto"></ul>
+        </section>
+        <p id="carousel-status" class="visually-hidden" aria-live="polite"></p>
+    </main>
+
+    <div class="planet" aria-hidden="true">
+        <img src="img/ui/earth-projects.webp" srcset="img/ui/earth-projects-sm.webp 760w, img/ui/earth-projects.webp 1243w" sizes="(max-width: 600px) 135vw, (max-width: 900px) 100vw, 1000px" alt="" width="1243" height="492" decoding="async">
+    </div>
+    <img class="hint hint--press" src="img/ui/hint-press.svg" alt="" aria-hidden="true" width="78" height="126">
+    <img class="hint hint--scroll" src="img/ui/hint-scroll.svg" alt="" aria-hidden="true" width="90" height="126">
+</body>
+</html>

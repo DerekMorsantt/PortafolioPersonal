@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Página no encontrada | Derek Morales</title>
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Esta página no existe.">
+    <meta name="theme-color" content="#1d1d2c">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Página no encontrada | Derek Morales">
+    <meta property="og:description" content="Esta página no existe.">
+    <script>
+        (function () {
+            var path = location.pathname;
+            var old = path.match(/^(.*?\/)(contact|inicio2|proyecto2?|wallpaper|assets)\/[^/]*$/);
+            var base = old ? old[1] : '/';
+            if (!old && /\.github\.io$/.test(location.hostname)) {
+                var seg = path.split('/')[1];
+                if (seg && seg.indexOf('.') === -1) base = '/' + seg + '/';
+            }
+            var map = {
+                'contact/contact.html': 'contacto.html',
+                'inicio2/inicio2.html': 'index.html#about',
+                'proyecto/proyecto.html': 'habilidades.html',
+                'proyecto2/proyecto2.html': 'proyectos.html#hospital', 'proyecto2/proyecto21.html': 'proyectos.html#hospital',
+                'proyecto2/proyecto3.html': 'proyectos.html#e-commerce', 'proyecto2/proyecto31.html': 'proyectos.html#e-commerce',
+                'proyecto2/proyecto4.html': 'proyectos.html#restaurante', 'proyecto2/proyecto41.html': 'proyectos.html#restaurante',
+                'proyecto2/proyecto5.html': 'proyectos.html#portafolio-java', 'proyecto2/proyecto51.html': 'proyectos.html#portafolio-java',
+                'proyecto2/proyecto7.html': 'proyectos.html#lista-de-compras', 'proyecto2/proyecto71.html': 'proyectos.html#lista-de-compras',
+                'proyecto2/proyecto6.html': 'proyectos.html#todos', 'proyecto2/proyecto61.html': 'proyectos.html#todos'
+            };
+            var target = map[path.slice(base.length)];
+            if (target) { location.replace(base + target); return; }
+            document.write('<base href="' + base + '">');
+        })();
+    </script>
+    <link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
+    <link rel="preload" as="image" href="img/bg/galaxy.webp" media="(min-width: 901px)">
+    <link rel="preload" as="image" href="img/bg/galaxy-sm.webp" media="(max-width: 900px)">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="bg-galaxy" data-page="notfound">
+    <header class="topbar">
+        <a class="toplink" href="contacto.html">Contact me</a>
+    </header>
+
+    <main id="main" class="stage notfound" style="justify-content: center; --stage-pb: 4rem">
+        <h1>404</h1>
+        <p>Parece que esta página se perdió en el espacio.</p>
+        <a class="btn btn--solid" href="index.html">Volver al inicio</a>
+    </main>
+</body>
+</html>

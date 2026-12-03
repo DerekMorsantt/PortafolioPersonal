@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contacto | Derek Morales</title>
+    <meta name="description" content="Ponte en contacto con Derek Morales.">
+    <meta name="theme-color" content="#1d1d2c">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto | Derek Morales">
+    <meta property="og:description" content="Ponte en contacto con Derek Morales.">
+    <link rel="icon" href="img/ui/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
+    <link rel="preload" as="image" href="img/bg/contact.webp" media="(min-width: 901px)">
+    <link rel="preload" as="image" href="img/bg/contact-sm.webp" media="(max-width: 900px)">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="bg-contact" data-page="contact">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="topbar topbar--start">
+        <a class="toplink" href="index.html" data-back>&lt; Go back</a>
+    </header>
+
+    <main id="main" class="stage" style="--stage-pb: 1rem">
+        <h1><img class="contact-title" src="img/ui/title-contact.svg" alt="Contact me" width="351" height="132"></h1>
+
+        <form id="contact-form" class="contact-form" novalidate>
+            <label for="cf-email">Email :</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+
+            <label for="cf-subject">Subject :</label>
+            <input id="cf-subject" name="subject" type="text" placeholder="Asunto" maxlength="120" required>
+
+            <label for="cf-message">Content :</label>
+            <textarea id="cf-message" name="message" placeholder="Escribe tu mensaje…" maxlength="2000" required></textarea>
+
+            <button class="btn btn--solid" type="submit">Enviar mensaje</button>
+        </form>
+        <p id="form-note" class="form-note" role="status"></p>
+    </main>
+
+    <nav aria-label="Redes sociales">
+        <ul class="socials socials--row" data-socials></ul>
+    </nav>
+</body>
+</html>
